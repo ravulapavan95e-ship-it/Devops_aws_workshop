@@ -1,20 +1,30 @@
-import java.util.Scanner;
 
-public class Addition{
+public class Addition {
+
     public static void main(String[] args) {
 
-        Scanner sc = new Scanner(System.in);
+        int a;
+        int b;
 
-        System.out.print("Enter a value: ");
-        int a = sc.nextInt();
+        if (args.length >= 2) {
+            a = Integer.parseInt(args[0]);
+            b = Integer.parseInt(args[1]);
+        } else {
+            java.util.Scanner sc = new java.util.Scanner(System.in);
 
-        System.out.print("Enter b value: ");
-        int b = sc.nextInt();
+            System.out.print("Enter first number: ");
+            a = sc.nextInt();
 
-        int c = a + b;
+            System.out.print("Enter second number: ");
+            b = sc.nextInt();
 
-        System.out.println("Addition of a and b = c = " + c);
+            sc.close();
+        }
 
-        sc.close();
+        int sum = a + b;
+
+        System.out.println("First number: " + a);
+        System.out.println("Second number: " + b);
+        System.out.println("Addition = " + sum);
     }
 }
