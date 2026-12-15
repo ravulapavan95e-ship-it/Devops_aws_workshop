@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -10,15 +11,17 @@
     <version>1.0</version>
 
     <build>
+
         <sourceDirectory>${project.basedir}</sourceDirectory>
 
         <plugins>
 
-            <!-- Java Compiler Plugin -->
+            <!-- Maven Compiler Plugin -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.13.0</version>
+
                 <configuration>
                     <includes>
                         <include>Addition.java</include>
@@ -33,16 +36,20 @@
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.5.0</version>
+
                 <configuration>
                     <mainClass>Addition</mainClass>
+
                     <arguments>
                         <argument>${num1}</argument>
                         <argument>${num2}</argument>
                     </arguments>
+
                 </configuration>
             </plugin>
 
         </plugins>
+
     </build>
 
 </project>
