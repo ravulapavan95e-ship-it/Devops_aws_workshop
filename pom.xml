@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
 
+<?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
@@ -11,12 +11,11 @@
     <version>1.0</version>
 
     <build>
-
         <sourceDirectory>${project.basedir}</sourceDirectory>
 
         <plugins>
 
-            <!-- Java Compiler Plugin -->
+            <!-- Maven Compiler Plugin -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
@@ -41,15 +40,14 @@
                     <mainClass>Addition</mainClass>
 
                     <arguments>
-                        <argument>10</argument>
-                        <argument>20</argument>
+                        <argument>${num1}</argument>
+                        <argument>${num2}</argument>
                     </arguments>
 
                 </configuration>
             </plugin>
 
         </plugins>
-
     </build>
 
 </project>
